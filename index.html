@@ -55,6 +55,57 @@
             -ms-overflow-style: none;
             scrollbar-width: none;
         }
+
+        /* Secciones Filosofía y Estudio */
+        .je-wrap{max-width:1380px;margin:0 auto;padding-left:24px;padding-right:24px}
+        .je-eyebrow{font:600 12px/1 Inter,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#8a8a8a;margin:0 0 22px}
+        .je-h2{font:400 clamp(38px,5vw,64px)/1.05 "Playfair Display",serif;margin:0 0 28px}
+        .je-h2 em,.je-quote h3 em{color:#8C8C8C}
+        .je-filo{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;padding-top:110px;padding-bottom:70px;align-items:center}
+        .je-filo p,.je-intro p{color:#4a4a4a;font-size:17px;line-height:1.7;font-weight:300;margin:0 0 18px;max-width:640px}
+        .je-filo .je-lead{font:italic 400 clamp(22px,2.4vw,30px)/1.35 "Playfair Display",serif;color:#121212;margin:30px 0 0;max-width:600px}
+        .je-lead small{display:block;font:600 12px/1 Inter,sans-serif;font-style:normal;letter-spacing:2px;text-transform:uppercase;color:#8a8a8a;margin-top:18px}
+        .je-filo figure{margin:0;background:#f8f9fa;padding:16px}
+        .je-filo figure img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+        .je-filo figcaption{border-top:1px solid #121212;margin-top:20px;padding-top:16px;font:600 11px/1 Inter,sans-serif;letter-spacing:1px;text-transform:uppercase;color:#8a8a8a}
+        .je-principios{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding-bottom:100px}
+        .je-principios div,.je-how div{padding:0 28px;border-left:1px solid #e5e5e5}
+        .je-principios div:first-child,.je-how div:first-child{border-left:0;padding-left:0}
+        .je-principios span{display:block;font:600 11px/1 Inter,sans-serif;letter-spacing:2px;color:#8a8a8a;margin-bottom:14px}
+        .je-principios h4,.je-how h4,.je-card h4{font:400 22px/1.3 "Playfair Display",serif;margin:0 0 10px}
+        .je-principios p,.je-how p,.je-card p{color:#6b6b6b;font-size:14px;line-height:1.7;font-weight:300;margin:0}
+        .je-inmo{background:#121212;color:#fff;text-align:center;padding:80px 24px}
+        .je-inmo .je-eyebrow{color:#9a9a9a}
+        .je-inmo h3{font:400 clamp(26px,3vw,40px)/1.25 "Playfair Display",serif;max-width:860px;margin:0 auto}
+        .je-inmo h3 em{color:#9a9a9a}
+        .je-intro{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;padding-top:110px;padding-bottom:90px;align-items:start}
+        .je-portrait{background:#f8f9fa;padding:14px;max-width:320px}
+        .je-portrait img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+        .je-quote{background:#F4F4F4;text-align:center;padding:90px 24px}
+        .je-bar{width:1px;height:64px;background:#121212;margin:0 auto 36px}
+        .je-quote h3{font:400 clamp(26px,3.4vw,44px)/1.2 "Playfair Display",serif;max-width:820px;margin:0 auto 24px}
+        .je-quote small{font:600 13px/1 Inter,sans-serif;letter-spacing:2px;text-transform:uppercase}
+        .je-how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding-top:80px;padding-bottom:80px;border-bottom:1px solid #e5e5e5}
+        .je-hitos{padding-top:100px;padding-bottom:120px}
+        .je-head{text-align:center;font:italic 400 38px/1 "Playfair Display",serif;margin:0 0 56px}
+        .je-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+        .je-ph{background:#f8f9fa;padding:16px}
+        .je-ph img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+        .je-cap{border-top:1px solid #121212;margin-top:24px;padding-top:22px}
+        .je-tag{font:600 11px/1 Inter,sans-serif !important;letter-spacing:1px;text-transform:uppercase;color:#8a8a8a !important;margin:0 0 12px !important}
+        .je-cta{text-align:center;padding:0 0 110px}
+        .je-cta a{font:400 14px/1 Inter,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#121212;border-bottom:1px solid #121212;padding-bottom:8px}
+        @media(max-width:860px){
+            .je-filo,.je-intro{grid-template-columns:1fr;gap:36px;padding-top:64px;padding-bottom:64px}
+            .je-principios{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+            .je-principios div,.je-how div{border-left:0;padding:0}
+            .je-how{grid-template-columns:1fr;gap:28px}
+            .je-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+        }
+        @media(max-width:520px){.je-grid{grid-template-columns:1fr}}
+        /* Galería de proyectos */
+        .je-nav-btn{position:absolute;top:50%;transform:translateY(-50%);color:#fff;font-size:44px;font-weight:200;padding:16px;cursor:pointer;user-select:none;z-index:70}
+        .je-nav-btn:hover{color:#ccc}
     </style>
 </head>
 <body class="bg-white text-editorial-dark font-sans selection:bg-editorial-dark selection:text-white">
@@ -72,7 +123,8 @@
             <!-- Desktop Menu -->
             <div class="hidden md:flex space-x-12 text-xs font-medium tracking-[0.2em] uppercase">
                 <a href="#proyectos" class="hover:text-editorial-accent transition-colors">Proyectos</a>
-                <a href="#filosofia" class="hover:text-editorial-accent transition-colors">Estudio</a>
+                <a href="#filosofia" class="hover:text-editorial-accent transition-colors">Filosofía</a>
+                <a href="#estudio" class="hover:text-editorial-accent transition-colors">Estudio</a>
                 <a href="#journal" class="hover:text-editorial-accent transition-colors">Journal</a>
                 <a href="#contacto" class="hover:text-editorial-accent transition-colors">Contacto</a>
             </div>
@@ -88,7 +140,8 @@
         <!-- Mobile Menu Overlay -->
         <div id="mobile-menu" class="hidden fixed inset-0 bg-editorial-dark text-white flex flex-col justify-center items-center space-y-8 text-2xl font-serif z-40">
             <a href="#proyectos" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Proyectos</a>
-            <a href="#filosofia" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Estudio</a>
+            <a href="#filosofia" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Filosofía</a>
+            <a href="#estudio" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Estudio</a>
             <a href="#journal" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Journal</a>
             <a href="#contacto" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Contacto</a>
             <button class="absolute top-6 right-6" onclick="document.getElementById('mobile-menu').classList.add('hidden')">
@@ -130,77 +183,144 @@
         </div>
     </header>
 
-    <!-- SECCIÓN FILOSOFÍA: Tipografía centrada -->
-    <section id="filosofia" class="py-24 bg-editorial-gray">
-        <div class="max-w-4xl mx-auto px-6 text-center">
-            <span class="block w-px h-16 bg-editorial-dark mx-auto mb-8"></span>
-            <h2 class="font-serif text-3xl md:text-5xl leading-tight mb-8">
-                "No diseñamos habitaciones, diseñamos <span class="italic">atmósferas</span>. El verdadero diseño reside en lo que no se ve."
-            </h2>
-            <p class="text-sm font-bold tracking-widest uppercase">— Jusepa Estudio</p>
-        </div>
-    </section>
-
     <!-- GRID DE PROYECTOS: Asimétrico estilo Revista AD -->
     <section id="proyectos" class="py-20 md:py-32 px-4 md:px-12 bg-white">
         <div class="max-w-screen-2xl mx-auto">
             <div class="flex justify-between items-end mb-16 border-b border-gray-200 pb-4">
                 <h3 class="font-serif text-4xl">Proyectos Recientes</h3>
-                <span class="hidden md:block text-xs font-bold tracking-[0.2em]">01 / 04</span>
+                <span class="hidden md:block text-xs font-bold tracking-[0.2em]">07 Proyectos</span>
             </div>
 
             <!-- Grid irregular -->
             <div class="grid grid-cols-1 md:grid-cols-12 gap-y-16 gap-x-8">
-                
-                <!-- Proyecto 1: Grande -->
-                <article class="md:col-span-8 group cursor-pointer">
+
+                <!-- Proyecto 01 -->
+                <article class="md:col-span-8 group cursor-pointer" onclick="openGallery(0)">
                     <div class="overflow-hidden mb-4 relative aspect-[4/3]">
-                        <img src="proyecto-apartamento-sol.jpg" 
-                             alt="Apartamento minimalista" 
+                        <img src="p-puntilla-01-exterior-terraza.jpg" 
+                             alt="Terraza y fachada de Casa La Puntilla" loading="lazy"
                              class="w-full h-full object-cover image-hover-zoom grayscale group-hover:grayscale-0 transition-all duration-700">
                     </div>
-                    <div class="flex justify-between items-baseline">
+                    <div class="flex justify-between items-baseline gap-4">
                         <div>
-                            <h4 class="font-serif text-2xl mb-1 group-hover:italic transition-all">Mawün Lodge</h4>
-                            <p class="text-xs text-gray-500 uppercase tracking-widest">Villarrica - Pucon, Chile</p>
+                            <h4 class="font-serif text-2xl mb-1 group-hover:italic transition-all">Casa La Puntilla</h4>
+                            <p class="text-xs text-gray-500 uppercase tracking-widest">Vivienda · Villarrica, Chile</p>
+                            <span class="mt-4 text-[10px] font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver proyecto · 6 fotos</span>
+                        <p class="text-[10px] text-gray-400 uppercase tracking-widest mt-2">Fotografías gentileza @casalapuntilla</p>
                         </div>
                         <span class="text-2xl font-serif text-gray-300">01</span>
                     </div>
                 </article>
 
-                <!-- Espacio vacío (Offset) -->
+                <!-- Texto del proyecto 01 -->
                 <div class="hidden md:block md:col-span-4">
                     <div class="h-full flex flex-col justify-center px-8">
                         <p class="font-serif text-xl leading-relaxed text-gray-500">
-                            Una exploración de texturas naturales y luz difusa. El hormigón se encuentra con el lino.
+                            Materiales elegidos para dar continuidad visual entre 5 dormitorios, 4 baños y áreas comunes, y resistir el clima del sur.
                         </p>
-                        <a href="#" class="mt-8 text-xs font-bold tracking-widest uppercase border-b border-gray-300 inline-block w-max pb-1">Ver caso de estudio</a>
+                        <a href="#" onclick="openGallery(0);return false;" class="mt-8 text-xs font-bold tracking-widest uppercase border-b border-gray-300 inline-block w-max pb-1">Ver caso de estudio</a>
                     </div>
                 </div>
-
-                <!-- Proyecto 2: Vertical -->
-                <article class="md:col-span-5 md:col-start-2 group cursor-pointer md:-mt-20 z-10">
+                <!-- Proyecto 02 -->
+                <article class="md:col-span-5 md:col-start-2 md:-mt-20 z-10 group cursor-pointer" onclick="openGallery(1)">
                     <div class="overflow-hidden mb-4 relative aspect-[3/4]">
-                        <img src="proyecto-loft-industrial.jpg" 
-                             alt="Interior con silla de diseño" 
+                        <img src="p-quincho-01-comedor.jpg" 
+                             alt="Comedor del quincho con zona de parrilla" loading="lazy"
                              class="w-full h-full object-cover image-hover-zoom grayscale group-hover:grayscale-0 transition-all duration-700">
                     </div>
-                    <div>
-                        <h4 class="font-serif text-2xl mb-1 group-hover:italic transition-all">Mawün Lodge </h4>
-                        <p class="text-xs text-gray-500 uppercase tracking-widest">Villarrica - Pucon IX Region ,Chile </p>
+                    <div class="flex justify-between items-baseline gap-4">
+                        <div>
+                            <h4 class="font-serif text-2xl mb-1 group-hover:italic transition-all">Quincho</h4>
+                            <p class="text-xs text-gray-500 uppercase tracking-widest">Espacio social</p>
+                        <p class="text-sm text-gray-500 font-light leading-relaxed mt-3 max-w-md">Un quincho de uso diario con piso tipo madera envejecida, que resiste el uso intenso y mantiene la calidez de la madera.</p>
+                            <span class="mt-4 text-[10px] font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver proyecto · 2 fotos</span>
+                        </div>
+                        <span class="text-2xl font-serif text-gray-300">02</span>
                     </div>
                 </article>
-
-                <!-- Proyecto 3 -->
-                <article class="md:col-span-5 md:col-start-8 group cursor-pointer">
+                <!-- Proyecto 03 -->
+                <article class="md:col-span-5 md:col-start-8 group cursor-pointer" onclick="openGallery(2)">
                     <div class="overflow-hidden mb-4 relative aspect-square">
-                        <img src="proyecto-villa-costa.jpg" 
-                             alt="Detalle arquitectonico" 
+                        <img src="p-marriet-01-fachada.jpg" 
+                             alt="Fachada del café" loading="lazy"
                              class="w-full h-full object-cover image-hover-zoom grayscale group-hover:grayscale-0 transition-all duration-700">
                     </div>
-                    <div>
-                        <h4 class="font-serif text-2xl mb-1 group-hover:italic transition-all">Mawün Lodge</h4>
-                        <p class="text-xs text-gray-500 uppercase tracking-widest">Villarrica - Pucon IX Region ,Chile</p>
+                    <div class="flex justify-between items-baseline gap-4">
+                        <div>
+                            <h4 class="font-serif text-2xl mb-1 group-hover:italic transition-all">Café y Pastelería Marriet</h4>
+                            <p class="text-xs text-gray-500 uppercase tracking-widest">Local comercial</p>
+                        <p class="text-sm text-gray-500 font-light leading-relaxed mt-3 max-w-md">Un local pensado para el alto tráfico, con materiales que envejecen bien y una atmósfera cálida.</p>
+                            <span class="mt-4 text-[10px] font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver proyecto · 6 fotos</span>
+                        </div>
+                        <span class="text-2xl font-serif text-gray-300">03</span>
+                    </div>
+                </article>
+                <!-- Proyecto 04 -->
+                <article class="md:col-span-7 group cursor-pointer" onclick="openGallery(3)">
+                    <div class="overflow-hidden mb-4 relative aspect-[4/3]">
+                        <img src="p-los-riscos-01-exterior.jpg" 
+                             alt="Fachada de Casa Los Riscos entre árboles, con el volcán al fondo" loading="lazy"
+                             class="w-full h-full object-cover image-hover-zoom grayscale group-hover:grayscale-0 transition-all duration-700">
+                    </div>
+                    <div class="flex justify-between items-baseline gap-4">
+                        <div>
+                            <h4 class="font-serif text-2xl mb-1 group-hover:italic transition-all">Casa Los Riscos</h4>
+                            <p class="text-xs text-gray-500 uppercase tracking-widest">Vivienda · Pucón, Chile</p>
+                        <p class="text-sm text-gray-500 font-light leading-relaxed mt-3 max-w-md">Baños, cocina y terraza con un mismo lenguaje material, definido junto al arquitecto y el constructor.</p>
+                            <span class="mt-4 text-[10px] font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver proyecto · 8 fotos</span>
+                        </div>
+                        <span class="text-2xl font-serif text-gray-300">04</span>
+                    </div>
+                </article>
+                <!-- Proyecto 05 -->
+                <article class="md:col-span-5 group cursor-pointer" onclick="openGallery(4)">
+                    <div class="overflow-hidden mb-4 relative aspect-[3/4]">
+                        <img src="p-deco2001-01-piso-meson.jpg" 
+                             alt="Piso símil madera y mesón" loading="lazy"
+                             class="w-full h-full object-cover image-hover-zoom grayscale group-hover:grayscale-0 transition-all duration-700">
+                    </div>
+                    <div class="flex justify-between items-baseline gap-4">
+                        <div>
+                            <h4 class="font-serif text-2xl mb-1 group-hover:italic transition-all">Tienda Deco 2001</h4>
+                            <p class="text-xs text-gray-500 uppercase tracking-widest">Local comercial · Villarrica, Chile</p>
+                        <p class="text-sm text-gray-500 font-light leading-relaxed mt-3 max-w-md">Un piso que aporta calidez frente a la lluvia y el bosque, y convierte la tienda en refugio para los objetos en exhibición.</p>
+                            <span class="mt-4 text-[10px] font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver proyecto · 5 fotos</span>
+                        </div>
+                        <span class="text-2xl font-serif text-gray-300">05</span>
+                    </div>
+                </article>
+                <!-- Proyecto 06 -->
+                <article class="md:col-span-5 md:col-start-2 group cursor-pointer" onclick="openGallery(5)">
+                    <div class="overflow-hidden mb-4 relative aspect-square">
+                        <img src="p-mawun-01-dormitorio.jpg" 
+                             alt="Dormitorio en madera nativa" loading="lazy"
+                             class="w-full h-full object-cover image-hover-zoom grayscale group-hover:grayscale-0 transition-all duration-700">
+                    </div>
+                    <div class="flex justify-between items-baseline gap-4">
+                        <div>
+                            <h4 class="font-serif text-2xl mb-1 group-hover:italic transition-all">Mawün Lodge</h4>
+                            <p class="text-xs text-gray-500 uppercase tracking-widest">Hotelería · Villarrica - Pucón, Chile</p>
+                        <p class="text-sm text-gray-500 font-light leading-relaxed mt-3 max-w-md">Un refugio de madera abierto al bosque, donde cada recorrido termina en la luz.</p>
+                            <span class="mt-4 text-[10px] font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver proyecto · 5 fotos</span>
+                        </div>
+                        <span class="text-2xl font-serif text-gray-300">06</span>
+                    </div>
+                </article>
+                <!-- Proyecto 07 -->
+                <article class="md:col-span-5 md:col-start-8 group cursor-pointer" onclick="openGallery(6)">
+                    <div class="overflow-hidden mb-4 relative aspect-[3/4]">
+                        <img src="p-casa-ag-01-bano-visitas.jpg" 
+                             alt="Baño de visitas con vanitorio de madera acanalada y azulejo verde" loading="lazy"
+                             class="w-full h-full object-cover image-hover-zoom grayscale group-hover:grayscale-0 transition-all duration-700">
+                    </div>
+                    <div class="flex justify-between items-baseline gap-4">
+                        <div>
+                            <h4 class="font-serif text-2xl mb-1 group-hover:italic transition-all">Casa AG</h4>
+                            <p class="text-xs text-gray-500 uppercase tracking-widest">Vivienda</p>
+                        <p class="text-sm text-gray-500 font-light leading-relaxed mt-3 max-w-md">Un baño de visitas donde la madera acanalada y el verde profundo convierten un espacio pequeño en un gesto de bienvenida.</p>
+                            <span class="mt-4 text-[10px] font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver foto</span>
+                        </div>
+                        <span class="text-2xl font-serif text-gray-300">07</span>
                     </div>
                 </article>
 
@@ -215,32 +335,93 @@
         <div class="max-w-screen-2xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
             <div>
                 <span class="text-xs font-bold tracking-[0.3em] text-gray-500 uppercase mb-4 block">Nuestro Enfoque</span>
-                <h2 class="font-serif text-4xl md:text-6xl mb-8 leading-tight">Diseño integral, <br> <span class="text-gray-500 italic">ejecución impecable.</span></h2>
+                <h2 class="font-serif text-4xl md:text-6xl mb-8 leading-tight">Del paisaje al detalle, <br> <span class="text-gray-500 italic">con mirada curatorial.</span></h2>
                 <p class="text-gray-400 font-light text-lg leading-relaxed max-w-md">
-                    Desde la concepción arquitectónica hasta la selección de la última pieza de arte. Nos especializamos en proyectos "llave en mano" para clientes que valoran la atemporalidad.
+                    Cada proyecto nace del lugar: la luz, el clima y el paisaje del sur de Chile. Desde ahí diseñamos interiores para ser vividos, eligiendo materiales, piezas y arte que dialogan con la arquitectura y con la vida de quien habita cada espacio.
                 </p>
             </div>
             
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
                 <div class="border-l border-gray-800 pl-6 hover:border-white transition-colors duration-500">
-                    <h5 class="font-serif text-xl mb-3">Arquitectura Interior</h5>
-                    <p class="text-sm text-gray-500 leading-relaxed">Redistribución de espacios y optimización de flujos.</p>
+                    <h5 class="font-serif text-xl mb-3">Interiorismo por sustracción</h5>
+                    <p class="text-sm text-gray-500 leading-relaxed">Distribución y recorridos pensados para que la luz y el espacio respiren.</p>
                 </div>
                 <div class="border-l border-gray-800 pl-6 hover:border-white transition-colors duration-500">
-                    <h5 class="font-serif text-xl mb-3">Diseño de Mobiliario</h5>
-                    <p class="text-sm text-gray-500 leading-relaxed">Piezas a medida diseñadas exclusivamente para su espacio.</p>
+                    <h5 class="font-serif text-xl mb-3">Mobiliario a medida</h5>
+                    <p class="text-sm text-gray-500 leading-relaxed">Piezas en maderas y piedras nobles, diseñadas para cada lugar y pensadas para durar.</p>
                 </div>
                 <div class="border-l border-gray-800 pl-6 hover:border-white transition-colors duration-500">
-                    <h5 class="font-serif text-xl mb-3">Consultoría de Arte</h5>
-                    <p class="text-sm text-gray-500 leading-relaxed">Curaduría de obras que dialogan con la arquitectura.</p>
+                    <h5 class="font-serif text-xl mb-3">Curaduría de arte y objeto</h5>
+                    <p class="text-sm text-gray-500 leading-relaxed">Obras y objetos que conectan con las personas y dan identidad a la vida diaria en cada espacio.</p>
                 </div>
                 <div class="border-l border-gray-800 pl-6 hover:border-white transition-colors duration-500">
-                    <h5 class="font-serif text-xl mb-3">Styling</h5>
-                    <p class="text-sm text-gray-500 leading-relaxed">El toque final que aporta vida y carácter.</p>
+                    <h5 class="font-serif text-xl mb-3">Atmósfera y styling</h5>
+                    <p class="text-sm text-gray-500 leading-relaxed">Luz, texturas y objetos que dan calidez y carácter a cada espacio.</p>
                 </div>
             </div>
         </div>
     </section>
+
+    <!-- SECCIÓN FILOSOFÍA: la marca -->
+    <section id="filosofia" class="je-wrap je-filo">
+        <div>
+            <p class="je-eyebrow">Filosofía — JUSEPA® Estudio</p>
+            <h2 class="je-h2">La poética<br><em>del vacío.</em></h2>
+            <p>Entendemos el interior como una atmósfera. Trabajamos por sustracción: dejamos lo esencial para que la luz, la materia y el silencio den forma al espacio.</p>
+            <p>Diseñamos desde el sur de Chile, atentos al paisaje, al clima y a la vida de quien habita cada lugar. El resultado son espacios serenos y atemporales, pensados para durar.</p>
+            <p class="je-lead">"Diseñamos atmósferas. El verdadero diseño vive en lo que se siente."<small>— JUSEPA® Estudio</small></p>
+        </div>
+        <figure><img src="estudio-filosofia-luz.jpg" alt="Cielo de madera natural con luz cálida, Casa Los Riscos" loading="lazy"><figcaption>Casa Los Riscos · Luz y madera</figcaption></figure>
+    </section>
+
+    <section class="je-wrap je-principios">
+        <div><span>01</span><h4>Luz</h4><p>La luz natural es nuestro primer material. Cada decisión busca que el espacio cambie con el día.</p></div>
+        <div><span>02</span><h4>Sustracción</h4><p>Elegimos menos y mejor. Cada pieza tiene un propósito y un lugar.</p></div>
+        <div><span>03</span><h4>Materia noble</h4><p>Maderas, piedras y texturas elegidas por cómo se sienten al tacto y cómo envejecen.</p></div>
+        <div><span>04</span><h4>Mirada curatorial</h4><p>Elegimos con criterio cada obra, objeto y material para que acompañen la vida de quien habita el espacio.</p></div>
+    </section>
+
+    <section class="je-inmo">
+        <p class="je-eyebrow">Proyectos inmobiliarios</p>
+        <h3>Llevamos esta mirada a pilotos y áreas comunes, en sintonía con los lineamientos de cada inmobiliaria: <em>espacios que transmiten calidez y calidad desde el primer recorrido.</em></h3>
+    </section>
+
+    <!-- SECCIÓN ESTUDIO: presentación y trayectoria -->
+    <section id="estudio" class="je-wrap je-intro">
+        <div class="je-portrait"><img src="estudio-retrato.jpg" alt="María José Riquelme" loading="lazy"></div>
+        <div>
+            <p class="je-eyebrow">El estudio — María José Riquelme</p>
+            <h2 class="je-h2">Diseño con<br><em>mirada curatorial.</em></h2>
+            <p>Soy María José Riquelme, diseñadora y curadora. Me formé en Diseño en la Universidad Católica de Temuco y en Curaduría de Cultura Visual en Sheffield Hallam University, Inglaterra, donde viví casi nueve años trabajando entre galerías de arte y proyectos de interiorismo.</p>
+            <p>De vuelta en el sur de Chile, como docente universitaria, enseñé historia del diseño, estética, composición y materiales, siempre con el taller como espacio de práctica. En paralelo, trabajé en el Consejo Nacional de la Cultura y las Artes, hoy Ministerio de las Culturas, impulsando las industrias creativas de La Araucanía. Luego pasé años especificando revestimientos y terminaciones junto a arquitectos, constructoras, inmobiliarias y clientes. En 2025 fundé JUSEPA® Estudio para unir todo eso en una forma de trabajar: elegir cada material, cada pieza y cada luz pensando en la vida de quien habita cada espacio.</p>
+        </div>
+    </section>
+
+    <section class="je-quote">
+        <div class="je-bar"></div>
+        <h3>"Curar un espacio es elegir con <em>criterio</em> lo que tiene sentido para quien lo habita y para el lugar donde está."</h3>
+        <small>— María José Riquelme</small>
+    </section>
+
+    <section class="je-wrap je-how">
+        <div><h4>Paisaje, arquitectura e interior</h4><p>Una sola unidad de diseño. El entorno es el punto de partida de cada decisión.</p></div>
+        <div><h4>Curaduría de materiales</h4><p>Selección, procedencia y mezcla de piezas con identidad territorial.</p></div>
+        <div><h4>Del concepto a la obra</h4><p>Dirección del proyecto y especificación técnica hasta la entrega.</p></div>
+    </section>
+
+    <section class="je-wrap je-hitos">
+        <p class="je-head">Trayectoria</p>
+        <div class="je-grid">
+                <article class="je-card"><div class="je-ph"><img src="estudio-hito-galeria.jpg" alt="Curaduría en galería de arte" loading="lazy"></div><div class="je-cap"><p class="je-tag">Reino Unido</p><h4>Curaduría en galería de arte</h4><p>Exposiciones de obra original de David Hockney, Henri Matisse y Marc Chagall en Cotelere Fine Art.</p></div></article>
+                <article class="je-card"><div class="je-ph"><img src="estudio-hito-magister.jpg" alt="Magíster en Curaduría de Cultura Visual" loading="lazy" style="object-position:50% 55%"></div><div class="je-cap"><p class="je-tag">Sheffield Hallam University</p><h4>Magíster en Curaduría de Cultura Visual</h4><p>Políticas culturales, industrias creativas y curaduría.</p></div></article>
+                <article class="je-card"><div class="je-ph"><img src="estudio-hito-mj-design.jpg" alt="Interiorismo residencial" loading="lazy"></div><div class="je-cap"><p class="je-tag">Inglaterra y Chile</p><h4>Interiorismo residencial</h4><p>Proyectos para clientes particulares con MJ Design, el estudio que cofundé.</p></div></article>
+                <article class="je-card"><div class="je-ph"><img src="estudio-hito-materiales.jpg" alt="Especificación de materiales" loading="lazy"></div><div class="je-cap"><p class="je-tag">Arquitectos y constructoras</p><h4>Especificación de materiales</h4><p>Nueve años especificando revestimientos y terminaciones para proyectos inmobiliarios.</p></div></article>
+                <article class="je-card"><div class="je-ph"><img src="estudio-hito-docencia.jpg" alt="Docencia universitaria en Diseño" loading="lazy"></div><div class="je-cap"><p class="je-tag">UC Temuco y U. Mayor</p><h4>Docencia universitaria en Diseño</h4><p>Composición, historia del diseño, talleres, tecnología y materiales.</p></div></article>
+                <article class="je-card"><div class="je-ph"><img src="estudio-hito-jusepa.jpg" alt="JUSEPA® Estudio" loading="lazy"></div><div class="je-cap"><p class="je-tag">Temuco y Pucón · 2025</p><h4>JUSEPA® Estudio</h4><p>Interiorismo con mirada curatorial, de la vivienda al proyecto inmobiliario.</p></div></article>
+        </div>
+    </section>
+
+    <div class="je-cta"><a href="#contacto">Conversemos sobre su proyecto</a></div>
 
     <!-- JOURNAL / NOTICIAS: Layout 3 columnas -->
     <section id="journal" class="py-24 px-6 bg-white">
@@ -339,7 +520,12 @@
         <!-- Botón de cerrar -->
         <span class="absolute top-4 right-8 text-white text-5xl font-light cursor-pointer hover:text-gray-300 z-[70]">&times;</span>
         <!-- Imagen ampliada -->
-        <img id="modal-img" class="max-h-[90vh] max-w-full object-contain shadow-2xl rounded-sm" src="" alt="Vista ampliada" onclick="event.stopPropagation()">
+        <span id="modal-prev" class="je-nav-btn left-2 md:left-8 hidden" onclick="event.stopPropagation();stepGallery(-1)">&#8249;</span>
+        <figure class="m-0 flex flex-col items-center" onclick="event.stopPropagation()">
+            <img id="modal-img" class="max-h-[82vh] max-w-full object-contain shadow-2xl rounded-sm" src="" alt="Vista ampliada">
+            <figcaption id="modal-cap" class="text-white/80 text-xs tracking-widest uppercase mt-4 text-center"></figcaption>
+        </figure>
+        <span id="modal-next" class="je-nav-btn right-2 md:right-8 hidden" onclick="event.stopPropagation();stepGallery(1)">&#8250;</span>
     </div>
 
     <!-- SCRIPTS -->
@@ -356,10 +542,37 @@
             }
         });
 
+        // Galerías de proyectos
+        const galleries = [{"t": "Casa La Puntilla", "imgs": [["p-puntilla-01-exterior-terraza.jpg", "Terraza y fachada de Casa La Puntilla"], ["p-puntilla-03-terraza-fachada.jpg", "Terraza junto a la fachada"], ["p-puntilla-07-living-ventanal.jpg", "Living con ventanal hacia el bosque"], ["p-puntilla-10-comedor-cocina.jpg", "Comedor y cocina integrados"], ["p-puntilla-11-cocina.jpg", "Cocina"], ["p-puntilla-15-bano.jpg", "Baño"]]}, {"t": "Quincho", "imgs": [["p-quincho-01-comedor.jpg", "Comedor del quincho con zona de parrilla"], ["p-quincho-02-detalle-piso.jpg", "Detalle de la transición entre pisos"]]}, {"t": "Café y Pastelería Marriet", "imgs": [["p-marriet-01-fachada.jpg", "Fachada del café"], ["p-marriet-02-salon.jpg", "Salón"], ["p-marriet-03-vitrina.jpg", "Vitrina"], ["p-marriet-04-mesa.jpg", "Mesa"], ["p-marriet-05-pasillo.jpg", "Pasillo"], ["p-marriet-06-comedor.jpg", "Comedor"]]}, {"t": "Casa Los Riscos", "imgs": [["p-los-riscos-01-exterior.jpg", "Fachada de Casa Los Riscos entre árboles, con el volcán al fondo"], ["p-los-riscos-02-cocina.jpg", "Cocina con cubierta negra veteada y muebles de madera"], ["p-los-riscos-05-vanitorio-doble.jpg", "Vanitorio doble de madera con cubierta de granito negro"], ["p-los-riscos-04-vanitorio.jpg", "Lavamanos de apoyo negro sobre granito"], ["p-los-riscos-06-ducha-nicho.jpg", "Ducha con muro efecto mármol y nicho"], ["p-los-riscos-07-ducha-mezclador.jpg", "Ducha con mezclador empotrado negro"], ["p-los-riscos-11-ducha-barra.jpg", "Barra de ducha negra tras mampara"], ["p-los-riscos-09-closet.jpg", "Clóset de madera con tiradores negros"]]}, {"t": "Tienda Deco 2001", "imgs": [["p-deco2001-01-piso-meson.jpg", "Piso símil madera y mesón"], ["p-deco2001-02-meson-isla.jpg", "Mesón isla"], ["p-deco2001-03-estanteria.jpg", "Estantería"], ["p-deco2001-04-meson-canastos.jpg", "Mesón con canastos"], ["p-deco2001-05-pasillo.jpg", "Pasillo de la tienda"]]}, {"t": "Mawün Lodge", "imgs": [["p-mawun-01-dormitorio.jpg", "Dormitorio en madera nativa"], ["p-mawun-02-pasillo.jpg", "Pasillo"], ["p-mawun-03-bano.jpg", "Baño"], ["p-mawun-06-bano-vanitorio.jpg", "Vanitorio de madera con lavamanos de apoyo"], ["p-mawun-05-proceso-ventanal.jpg", "Ventanal durante la obra"]]}, {"t": "Casa AG", "imgs": [["p-casa-ag-01-bano-visitas.jpg", "Baño de visitas con vanitorio de madera acanalada y azulejo verde"]]}];
+        let gIdx = -1, gPos = 0;
+        function showGallery() {
+            const g = galleries[gIdx], it = g.imgs[gPos];
+            const img = document.getElementById('modal-img');
+            img.src = it[0]; img.alt = it[1];
+            document.getElementById('modal-cap').textContent = g.t + ' · ' + it[1] + (g.imgs.length > 1 ? '  (' + (gPos + 1) + ' / ' + g.imgs.length + ')' : '');
+            const many = g.imgs.length > 1;
+            document.getElementById('modal-prev').classList.toggle('hidden', !many);
+            document.getElementById('modal-next').classList.toggle('hidden', !many);
+        }
+        function openGallery(i) {
+            gIdx = i; gPos = 0; showGallery();
+            document.getElementById('image-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+        function stepGallery(d) {
+            if (gIdx < 0) return;
+            const n = galleries[gIdx].imgs.length;
+            gPos = (gPos + d + n) % n; showGallery();
+        }
+
         // Funciones para el Visor de Imágenes (Modal)
         function openModal(src) {
             const modal = document.getElementById('image-modal');
             const modalImg = document.getElementById('modal-img');
+            gIdx = -1;
+            document.getElementById('modal-cap').textContent = '';
+            document.getElementById('modal-prev').classList.add('hidden');
+            document.getElementById('modal-next').classList.add('hidden');
             
             // Configurar la imagen y mostrar el modal
             modalImg.src = src;
@@ -382,6 +595,8 @@
             if (event.key === "Escape") {
                 closeModal();
             }
+            if (event.key === "ArrowRight") stepGallery(1);
+            if (event.key === "ArrowLeft") stepGallery(-1);
         });
     </script>
 </body>
