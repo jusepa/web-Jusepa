@@ -195,7 +195,7 @@
             <div class="grid grid-cols-1 md:grid-cols-12 gap-y-16 gap-x-8">
 
                 <!-- Proyecto 01 -->
-                <article class="md:col-span-8 md:mb-24 group cursor-pointer" onclick="openGallery(0)">
+                <article class="md:col-span-8 md:mb-24 group cursor-pointer" id="casa-la-puntilla" style="scroll-margin-top:96px" onclick="openGallery(0)">
                     <div class="overflow-hidden mb-4 relative aspect-[4/3]">
                         <img src="p-puntilla-01-exterior-terraza.jpg" 
                              alt="Terraza y fachada de Casa La Puntilla" loading="lazy"
@@ -222,7 +222,7 @@
                     </div>
                 </div>
                 <!-- Proyecto 02 -->
-                <article class="md:col-span-5 md:col-start-2 md:-mt-20 z-10 group cursor-pointer" onclick="openGallery(1)">
+                <article class="md:col-span-5 md:col-start-2 md:-mt-20 z-10 group cursor-pointer" id="quincho" style="scroll-margin-top:96px" onclick="openGallery(1)">
                     <div class="overflow-hidden mb-4 relative aspect-[3/4]">
                         <img src="p-quincho-01-comedor.jpg" 
                              alt="Comedor del quincho con zona de parrilla" loading="lazy"
@@ -239,7 +239,7 @@
                     </div>
                 </article>
                 <!-- Proyecto 03 -->
-                <article class="md:col-span-5 md:col-start-8 group cursor-pointer" onclick="openGallery(2)">
+                <article class="md:col-span-5 md:col-start-8 group cursor-pointer" id="marriet" style="scroll-margin-top:96px" onclick="openGallery(2)">
                     <div class="overflow-hidden mb-4 relative aspect-square">
                         <img src="p-marriet-01-fachada.jpg" 
                              alt="Fachada del café" loading="lazy"
@@ -256,7 +256,7 @@
                     </div>
                 </article>
                 <!-- Proyecto 04 -->
-                <article class="md:col-span-7 group cursor-pointer" onclick="openGallery(3)">
+                <article class="md:col-span-7 group cursor-pointer" id="casa-los-riscos" style="scroll-margin-top:96px" onclick="openGallery(3)">
                     <div class="overflow-hidden mb-4 relative aspect-[4/3]">
                         <img src="p-los-riscos-01-exterior.jpg" 
                              alt="Fachada de Casa Los Riscos entre árboles, con el volcán al fondo" loading="lazy"
@@ -273,7 +273,7 @@
                     </div>
                 </article>
                 <!-- Proyecto 05 -->
-                <article class="md:col-span-5 group cursor-pointer" onclick="openGallery(4)">
+                <article class="md:col-span-5 group cursor-pointer" id="deco-2001" style="scroll-margin-top:96px" onclick="openGallery(4)">
                     <div class="overflow-hidden mb-4 relative aspect-[3/4]">
                         <img src="p-deco2001-01-piso-meson.jpg" 
                              alt="Piso símil madera y mesón" loading="lazy"
@@ -290,7 +290,7 @@
                     </div>
                 </article>
                 <!-- Proyecto 06 -->
-                <article class="md:col-span-5 md:col-start-2 group cursor-pointer" onclick="openGallery(5)">
+                <article class="md:col-span-5 md:col-start-2 group cursor-pointer" id="mawun-lodge" style="scroll-margin-top:96px" onclick="openGallery(5)">
                     <div class="overflow-hidden mb-4 relative aspect-square">
                         <img src="p-mawun-01-dormitorio.jpg" 
                              alt="Dormitorio en madera nativa" loading="lazy"
@@ -307,7 +307,7 @@
                     </div>
                 </article>
                 <!-- Proyecto 07 -->
-                <article class="md:col-span-5 md:col-start-8 group cursor-pointer" onclick="openGallery(6)">
+                <article class="md:col-span-5 md:col-start-8 group cursor-pointer" id="casa-ag" style="scroll-margin-top:96px" onclick="openGallery(6)">
                     <div class="overflow-hidden mb-4 relative aspect-[3/4]">
                         <img src="p-casa-ag-01-bano-visitas.jpg" 
                              alt="Baño de visitas con vanitorio de madera acanalada y azulejo verde" loading="lazy"
@@ -324,7 +324,7 @@
                     </div>
                 </article>
                 <!-- Proyecto 08 -->
-                <article class="md:col-span-5 md:col-start-2 group cursor-pointer" onclick="openGallery(9)">
+                <article class="md:col-span-5 md:col-start-2 group cursor-pointer" id="local-comercial" style="scroll-margin-top:96px" onclick="openGallery(9)">
                     <div class="overflow-hidden mb-4 relative aspect-[3/4]">
                         <img src="p-local-06-fachada-b.jpg" 
                              alt="Fachada del local comercial en obra, con revestimiento metálico y madera" loading="lazy"
@@ -341,7 +341,7 @@
                     </div>
                 </article>
                 <!-- Proyecto 09 -->
-                <article class="md:col-span-5 md:col-start-8 group cursor-pointer" onclick="openGallery(10)">
+                <article class="md:col-span-5 md:col-start-8 group cursor-pointer" id="casa-cb" style="scroll-margin-top:96px" onclick="openGallery(10)">
                     <div class="overflow-hidden mb-4 relative aspect-[3/4]">
                         <img src="p-casa-cb-01-ventana-volcan.jpg" 
                              alt="Ventana en esquina con vista al volcán, Casa CB en obra" loading="lazy"
@@ -491,7 +491,7 @@
                         <a href="#" onclick="openGallery(8);return false;" class="mt-4 text-xs font-bold tracking-widest uppercase border-b border-gray-300 inline-block w-max pb-1">Ver las fotos</a>
                     </div>
                 </article>
-                <article class="group">
+                <article class="group" id="casa-cg" style="scroll-margin-top:96px">
                     <div class="h-64 overflow-hidden mb-6 p-4 bg-gray-50">
                         <img src="p-casa-cg-exterior.jpg" alt="Casa de revestimiento negro y grandes ventanales entre árboles, Casa CG" loading="lazy"
                              class="w-full h-full object-cover image-hover-zoom cursor-zoom-in"
@@ -635,6 +635,19 @@
             if (event.key === "ArrowRight") stepGallery(1);
             if (event.key === "ArrowLeft") stepGallery(-1);
         });
+
+
+        // Enlace propio por proyecto: jusepa.cl/#casa-cb abre ese proyecto
+        const projectLinks = {"casa-la-puntilla":0,"quincho":1,"marriet":2,"casa-los-riscos":3,"deco-2001":4,"mawun-lodge":5,"casa-ag":6,"casa-cg":7,"local-comercial":9,"casa-cb":10};
+        function openFromHash() {
+            const slug = decodeURIComponent(location.hash.slice(1));
+            if (!(slug in projectLinks)) return;
+            const el = document.getElementById(slug);
+            if (el) el.scrollIntoView();
+            openGallery(projectLinks[slug]);
+        }
+        window.addEventListener('load', openFromHash);
+        window.addEventListener('hashchange', openFromHash);
 
         // Protección de fotos: sin clic derecho ni arrastrar
         document.addEventListener('contextmenu', function(e){ if (e.target.tagName === 'IMG') e.preventDefault(); });
