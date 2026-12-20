@@ -107,6 +107,41 @@
         /* Galería de proyectos */
         .je-nav-btn{position:absolute;top:50%;transform:translateY(-50%);color:#fff;font-size:44px;font-weight:200;padding:16px;cursor:pointer;user-select:none;z-index:70}
         .je-nav-btn:hover{color:#ccc}
+
+        /* Formulario de cotización */
+        .je-cot{background:#F4F4F4;padding:110px 0}
+        .je-cot-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:start}
+        .je-cot-intro p{color:#4a4a4a;font-size:17px;line-height:1.7;font-weight:300;margin:0 0 18px;max-width:460px}
+        .je-cot form{background:#fff;padding:44px}
+        .je-f{margin:0 0 30px}
+        .je-f-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+        .je-f label.je-l,.je-f legend{display:block;font:600 11px/1 Inter,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#8a8a8a;margin:0 0 12px;padding:0}
+        .je-f fieldset{border:0;margin:0;padding:0;min-width:0}
+        .je-f input[type=text],.je-f input[type=number],.je-f select{width:100%;border:0;border-bottom:1px solid #121212;background:transparent;padding:10px 0;font:300 16px/1.4 Inter,sans-serif;color:#121212;border-radius:0;outline:none;-webkit-appearance:none;appearance:none}
+        .je-f select{background-image:linear-gradient(45deg,transparent 50%,#121212 50%),linear-gradient(135deg,#121212 50%,transparent 50%);background-position:calc(100% - 12px) 55%,calc(100% - 7px) 55%;background-size:5px 5px;background-repeat:no-repeat;padding-right:24px}
+        .je-f input:focus,.je-f select:focus{border-bottom-color:#8C8C8C}
+        .je-f input::placeholder{color:#b0b0b0}
+        .je-chips{display:flex;flex-wrap:wrap;gap:10px}
+        .je-chips label{cursor:pointer}
+        .je-chips input{position:absolute;opacity:0;width:1px;height:1px}
+        .je-chips span{display:inline-block;border:1px solid #d4d4d4;padding:10px 16px;font:400 13px/1 Inter,sans-serif;color:#4a4a4a;transition:all .2s}
+        .je-chips label:hover span{border-color:#121212}
+        .je-chips input:checked+span{background:#121212;border-color:#121212;color:#fff}
+        .je-chips input:focus-visible+span{outline:2px solid #8C8C8C;outline-offset:2px}
+        .je-btn{display:inline-block;background:#121212;color:#fff;border:0;padding:18px 36px;font:500 12px/1 Inter,sans-serif;letter-spacing:3px;text-transform:uppercase;cursor:pointer;transition:background .3s}
+        .je-btn:hover{background:#3a3a3a}
+        .je-btn[disabled]{opacity:.6;cursor:wait}
+        .je-cot-ok{display:none;text-align:center;padding:40px 10px}
+        .je-cot-ok h3{font:400 32px/1.2 "Playfair Display",serif;margin:0 0 14px}
+        .je-cot-ok p{color:#6b6b6b;font-size:15px;font-weight:300;margin:0}
+        .je-cot-aviso{font-size:13px;color:#8a8a8a;margin-top:16px;font-weight:300}
+        .je-hp{position:absolute;left:-9999px}
+        @media(max-width:860px){
+            .je-cot{padding:64px 0}
+            .je-cot-grid{grid-template-columns:1fr;gap:32px}
+            .je-cot form{padding:28px 22px}
+            .je-f-row{grid-template-columns:1fr;gap:0}
+        }
     </style>
 </head>
 <body class="bg-white text-editorial-dark font-sans selection:bg-editorial-dark selection:text-white">
@@ -127,6 +162,7 @@
                 <a href="#filosofia" class="hover:text-editorial-accent transition-colors">Filosofía</a>
                 <a href="#estudio" class="hover:text-editorial-accent transition-colors">Estudio</a>
                 <a href="#journal" class="hover:text-editorial-accent transition-colors">Journal</a>
+                <a href="#cotizar" class="hover:text-editorial-accent transition-colors">Cotizar</a>
                 <a href="#contacto" class="hover:text-editorial-accent transition-colors">Contacto</a>
             </div>
 
@@ -144,6 +180,7 @@
             <a href="#filosofia" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Filosofía</a>
             <a href="#estudio" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Estudio</a>
             <a href="#journal" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Journal</a>
+            <a href="#cotizar" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Cotizar</a>
             <a href="#contacto" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Contacto</a>
             <button class="absolute top-6 right-6" onclick="document.getElementById('mobile-menu').classList.add('hidden')">
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -509,6 +546,95 @@
         </div>
     </section>
 
+
+    <!-- FORMULARIO DE COTIZACIÓN (link para Instagram: jusepa.cl/#cotizar) -->
+    <section id="cotizar" class="je-cot" style="scroll-margin-top:80px">
+        <div class="je-wrap je-cot-grid">
+            <div class="je-cot-intro">
+                <p class="je-eyebrow">Cotización</p>
+                <h2 class="je-h2">Cotice su<br><em>proyecto.</em></h2>
+                <p>Cuéntenos sobre su espacio y le preparamos una propuesta a su medida.</p>
+                <p>Lo leemos con atención y le respondemos a la brevedad.</p>
+            </div>
+            <div>
+                <form id="form-cotizar" novalidate>
+                    <input type="text" name="_honey" class="je-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+                    <div class="je-f-row">
+                        <div class="je-f">
+                            <label class="je-l" for="cot-nombre">Nombre</label>
+                            <input type="text" id="cot-nombre" name="Nombre" required autocomplete="name">
+                        </div>
+                        <div class="je-f">
+                            <label class="je-l" for="cot-contacto">Correo o teléfono</label>
+                            <input type="text" id="cot-contacto" name="Correo o teléfono" required autocomplete="email">
+                        </div>
+                    </div>
+                    <div class="je-f-row">
+                        <div class="je-f">
+                            <label class="je-l" for="cot-lugar">Lugar del proyecto</label>
+                            <input type="text" id="cot-lugar" name="Lugar del proyecto" placeholder="Comuna o ciudad">
+                        </div>
+                        <div class="je-f">
+                            <label class="je-l" for="cot-m2">Metros cuadrados</label>
+                            <input type="number" id="cot-m2" name="Metros cuadrados" min="1" inputmode="numeric" placeholder="Aproximados">
+                        </div>
+                    </div>
+                    <div class="je-f">
+                        <fieldset>
+                            <legend>Tipo de proyecto</legend>
+                            <div class="je-chips">
+                                <label><input type="radio" name="Tipo de proyecto" value="Casa"><span>Casa</span></label>
+                                <label><input type="radio" name="Tipo de proyecto" value="Departamento"><span>Departamento</span></label>
+                                <label><input type="radio" name="Tipo de proyecto" value="Local comercial"><span>Local comercial</span></label>
+                                <label><input type="radio" name="Tipo de proyecto" value="Otro"><span>Otro</span></label>
+                            </div>
+                        </fieldset>
+                    </div>
+                    <div class="je-f">
+                        <fieldset>
+                            <legend>Espacios que quiere diseñar</legend>
+                            <div class="je-chips">
+                                <label><input type="checkbox" name="Espacios" value="Living"><span>Living</span></label>
+                                <label><input type="checkbox" name="Espacios" value="Comedor"><span>Comedor</span></label>
+                                <label><input type="checkbox" name="Espacios" value="Cocina"><span>Cocina</span></label>
+                                <label><input type="checkbox" name="Espacios" value="Dormitorios"><span>Dormitorios</span></label>
+                                <label><input type="checkbox" name="Espacios" value="Baños"><span>Baños</span></label>
+                                <label><input type="checkbox" name="Espacios" value="Terraza o quincho"><span>Terraza o quincho</span></label>
+                                <label><input type="checkbox" name="Espacios" value="Toda la casa"><span>Toda la casa</span></label>
+                            </div>
+                        </fieldset>
+                    </div>
+                    <div class="je-f">
+                        <fieldset>
+                            <legend>Etapa</legend>
+                            <div class="je-chips">
+                                <label><input type="radio" name="Etapa" value="Construyendo"><span>Construyendo</span></label>
+                                <label><input type="radio" name="Etapa" value="Remodelando"><span>Remodelando</span></label>
+                            </div>
+                        </fieldset>
+                    </div>
+                    <div class="je-f">
+                        <label class="je-l" for="cot-fecha">Fecha aproximada</label>
+                        <select id="cot-fecha" name="Fecha aproximada">
+                            <option value="" selected>Elija una opción</option>
+                            <option>Lo antes posible</option>
+                            <option>En 1 a 3 meses</option>
+                            <option>En 3 a 6 meses</option>
+                            <option>Más adelante</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="je-btn" id="cot-enviar">Enviar solicitud</button>
+                    <p class="je-cot-aviso" id="cot-aviso" aria-live="polite"></p>
+                </form>
+                <div class="je-cot-ok" id="cot-ok">
+                    <div class="je-bar"></div>
+                    <h3>Gracias por escribirnos.</h3>
+                    <p>Recibimos su solicitud. Le escribiremos pronto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- FOOTER: Simple y limpio -->
     <footer id="contacto" class="bg-white border-t border-gray-200 pt-20 pb-10 px-6">
         <div class="max-w-screen-2xl mx-auto">
@@ -649,6 +775,47 @@
         }
         window.addEventListener('load', openFromHash);
         window.addEventListener('hashchange', openFromHash);
+
+
+        // Formulario de cotización: las respuestas llegan al correo del estudio
+        (function(){
+            const MODO_VISTA = false;
+            const form = document.getElementById('form-cotizar');
+            if (!form) return;
+            const aviso = document.getElementById('cot-aviso');
+            const boton = document.getElementById('cot-enviar');
+            form.addEventListener('submit', function(e){
+                e.preventDefault();
+                aviso.textContent = '';
+                const nombre = form.querySelector('#cot-nombre');
+                const contacto = form.querySelector('#cot-contacto');
+                if (!nombre.value.trim()) { aviso.textContent = 'Escriba su nombre para continuar.'; nombre.focus(); return; }
+                if (!contacto.value.trim()) { aviso.textContent = 'Deje su correo o teléfono para responderle.'; contacto.focus(); return; }
+                if (form._honey.value) return;
+                const datos = {};
+                new FormData(form).forEach(function(v, k){
+                    if (k === '_honey' || !String(v).trim()) return;
+                    datos[k] = datos[k] ? datos[k] + ', ' + v : v;
+                });
+                if (datos['Metros cuadrados']) datos['Metros cuadrados'] += ' m²';
+                datos._subject = 'Nueva cotización desde jusepa.cl: ' + nombre.value.trim();
+                datos._template = 'table';
+                const listo = function(){ form.style.display = 'none'; document.getElementById('cot-ok').style.display = 'block'; };
+                if (MODO_VISTA) { listo(); return; }
+                boton.disabled = true; boton.textContent = 'Enviando…';
+                fetch('https://formsubmit.co/ajax/jusepaestudio@gmail.com', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+                    body: JSON.stringify(datos)
+                }).then(function(r){ return r.json(); }).then(function(r){
+                    if (String(r.success) === 'true') { listo(); }
+                    else { throw new Error(); }
+                }).catch(function(){
+                    boton.disabled = false; boton.textContent = 'Enviar solicitud';
+                    aviso.innerHTML = 'Puede intentarlo de nuevo o escribirnos a <a href="mailto:jusepaestudio@gmail.com" style="text-decoration:underline">jusepaestudio@gmail.com</a>.';
+                });
+            });
+        })();
 
         // Protección de fotos: sin clic derecho ni arrastrar
         document.addEventListener('contextmenu', function(e){ if (e.target.tagName === 'IMG') e.preventDefault(); });
