@@ -59,20 +59,20 @@
 
         /* Secciones Filosofía y Estudio */
         .je-wrap{max-width:1380px;margin:0 auto;padding-left:24px;padding-right:24px}
-        .je-eyebrow{font:600 12px/1 Inter,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#8a8a8a;margin:0 0 22px}
+        .je-eyebrow{font:600 12px/1 Inter,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#6b6b6b;margin:0 0 22px}
         .je-h2{font:400 clamp(38px,5vw,64px)/1.05 "Playfair Display",serif;margin:0 0 28px}
         .je-h2 em,.je-quote h3 em{color:#8C8C8C}
         .je-filo{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;padding-top:110px;padding-bottom:70px;align-items:center}
         .je-filo p,.je-intro p{color:#4a4a4a;font-size:17px;line-height:1.7;font-weight:300;margin:0 0 18px;max-width:640px}
         .je-filo .je-lead{font:italic 400 clamp(22px,2.4vw,30px)/1.35 "Playfair Display",serif;color:#121212;margin:30px 0 0;max-width:600px}
-        .je-lead small{display:block;font:600 12px/1 Inter,sans-serif;font-style:normal;letter-spacing:2px;text-transform:uppercase;color:#8a8a8a;margin-top:18px}
+        .je-lead small{display:block;font:600 12px/1 Inter,sans-serif;font-style:normal;letter-spacing:2px;text-transform:uppercase;color:#6b6b6b;margin-top:18px}
         .je-filo figure{margin:0;background:#f8f9fa;padding:16px}
         .je-filo figure img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
-        .je-filo figcaption{border-top:1px solid #121212;margin-top:20px;padding-top:16px;font:600 11px/1 Inter,sans-serif;letter-spacing:1px;text-transform:uppercase;color:#8a8a8a}
+        .je-filo figcaption{border-top:1px solid #121212;margin-top:20px;padding-top:16px;font:600 12px/1 Inter,sans-serif;letter-spacing:1px;text-transform:uppercase;color:#6b6b6b}
         .je-principios{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding-bottom:100px}
         .je-principios div,.je-how div{padding:0 28px;border-left:1px solid #e5e5e5}
         .je-principios div:first-child,.je-how div:first-child{border-left:0;padding-left:0}
-        .je-principios span{display:block;font:600 11px/1 Inter,sans-serif;letter-spacing:2px;color:#8a8a8a;margin-bottom:14px}
+        .je-principios span{display:block;font:600 12px/1 Inter,sans-serif;letter-spacing:2px;color:#6b6b6b;margin-bottom:14px}
         .je-principios h4,.je-how h4,.je-card h4{font:400 22px/1.3 "Playfair Display",serif;margin:0 0 10px}
         .je-principios p,.je-how p,.je-card p{color:#6b6b6b;font-size:14px;line-height:1.7;font-weight:300;margin:0}
         .je-inmo{background:#121212;color:#fff;text-align:center;padding:80px 24px}
@@ -93,7 +93,7 @@
         .je-ph{background:#f8f9fa;padding:16px}
         .je-ph img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
         .je-cap{border-top:1px solid #121212;margin-top:24px;padding-top:22px}
-        .je-tag{font:600 11px/1 Inter,sans-serif !important;letter-spacing:1px;text-transform:uppercase;color:#8a8a8a !important;margin:0 0 12px !important}
+        .je-tag{font:600 12px/1 Inter,sans-serif !important;letter-spacing:1px;text-transform:uppercase;color:#6b6b6b !important;margin:0 0 12px !important}
         .je-cta{text-align:center;padding:0 0 110px}
         .je-cta a{font:400 14px/1 Inter,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#121212;border-bottom:1px solid #121212;padding-bottom:8px}
         @media(max-width:860px){
@@ -107,6 +107,8 @@
         /* Galería de proyectos */
         .je-nav-btn{position:absolute;top:50%;transform:translateY(-50%);color:#fff;font-size:44px;font-weight:200;padding:16px;cursor:pointer;user-select:none;z-index:70}
         .je-nav-btn:hover{color:#ccc}
+        a:focus-visible,button:focus-visible{outline:2px solid #121212;outline-offset:3px}
+        #image-modal button:focus-visible,#mobile-menu a:focus-visible,#mobile-menu button:focus-visible{outline-color:#fff}
 
         /* Formulario de cotización */
         .je-cot{background:#F4F4F4;padding:110px 0}
@@ -115,16 +117,16 @@
         .je-cot form{background:#fff;padding:44px}
         .je-f{margin:0 0 30px}
         .je-f-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
-        .je-f label.je-l,.je-f legend{display:block;font:600 11px/1 Inter,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#8a8a8a;margin:0 0 12px;padding:0}
+        .je-f label.je-l,.je-f legend{display:block;font:600 12px/1 Inter,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#6b6b6b;margin:0 0 12px;padding:0}
         .je-f fieldset{border:0;margin:0;padding:0;min-width:0}
         .je-f input[type=text],.je-f input[type=number],.je-f select{width:100%;border:0;border-bottom:1px solid #121212;background:transparent;padding:10px 0;font:300 16px/1.4 Inter,sans-serif;color:#121212;border-radius:0;outline:none;-webkit-appearance:none;appearance:none}
         .je-f select{background-image:linear-gradient(45deg,transparent 50%,#121212 50%),linear-gradient(135deg,#121212 50%,transparent 50%);background-position:calc(100% - 12px) 55%,calc(100% - 7px) 55%;background-size:5px 5px;background-repeat:no-repeat;padding-right:24px}
-        .je-f input:focus,.je-f select:focus{border-bottom-color:#8C8C8C}
-        .je-f input::placeholder{color:#b0b0b0}
+        .je-f input:focus,.je-f select:focus{border-bottom-color:#121212;box-shadow:0 1px 0 #121212}
+        .je-f input::placeholder{color:#767676}
         .je-chips{display:flex;flex-wrap:wrap;gap:10px}
         .je-chips label{cursor:pointer}
         .je-chips input{position:absolute;opacity:0;width:1px;height:1px}
-        .je-chips span{display:inline-block;border:1px solid #d4d4d4;padding:10px 16px;font:400 13px/1 Inter,sans-serif;color:#4a4a4a;transition:all .2s}
+        .je-chips span{display:inline-block;border:1px solid #949494;padding:10px 16px;font:400 13px/1 Inter,sans-serif;color:#4a4a4a;transition:all .2s}
         .je-chips label:hover span{border-color:#121212}
         .je-chips input:checked+span{background:#121212;border-color:#121212;color:#fff}
         .je-chips input:focus-visible+span{outline:2px solid #8C8C8C;outline-offset:2px}
@@ -134,7 +136,7 @@
         .je-cot-ok{display:none;text-align:center;padding:40px 10px}
         .je-cot-ok h3{font:400 32px/1.2 "Playfair Display",serif;margin:0 0 14px}
         .je-cot-ok p{color:#6b6b6b;font-size:15px;font-weight:300;margin:0}
-        .je-cot-aviso{font-size:13px;color:#8a8a8a;margin-top:16px;font-weight:300}
+        .je-cot-aviso{font-size:13px;color:#121212;margin-top:16px;font-weight:300}
         .je-hp{position:absolute;left:-9999px}
         @media(max-width:860px){
             .je-cot{padding:64px 0}
@@ -167,7 +169,7 @@
             </div>
 
             <!-- Mobile Menu Button -->
-            <button class="md:hidden z-50" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+            <button class="md:hidden z-50" aria-label="Abrir menú" aria-controls="mobile-menu" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
                 </svg>
@@ -182,7 +184,7 @@
             <a href="#journal" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Journal</a>
             <a href="#cotizar" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Cotizar</a>
             <a href="#contacto" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Contacto</a>
-            <button class="absolute top-6 right-6" onclick="document.getElementById('mobile-menu').classList.add('hidden')">
+            <button class="absolute top-6 right-6" aria-label="Cerrar menú" onclick="document.getElementById('mobile-menu').classList.add('hidden')">
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12" />
                 </svg>
@@ -196,7 +198,7 @@
             
             <!-- Texto Principal -->
             <div class="lg:col-span-5 relative z-10 order-2 lg:order-1">
-                <p class="text-xs font-bold tracking-[0.3em] text-editorial-accent mb-4 uppercase">Edición 2026 — Interiores</p>
+                <p class="text-xs font-bold tracking-[0.3em] text-[#6b6b6b] mb-4 uppercase">Edición 2026 — Interiores</p>
                 <h1 class="font-serif text-5xl md:text-7xl lg:text-8xl leading-[0.95] mb-8">
                     La poética <br> <span class="italic text-editorial-accent">del vacío.</span>
                 </h1>
@@ -211,7 +213,7 @@
             <!-- Imagen Hero -->
             <div class="lg:col-span-7 h-[60vh] lg:h-[80vh] w-full overflow-hidden relative order-1 lg:order-2 group">
                 <img src="foto 1 2026-01-11 191404.jpg" 
-                     alt="Interior minimalista" 
+                     alt="Casa La Puntilla, Villarrica" 
                      class="w-full h-full object-cover image-hover-zoom">
                 <!-- Caption flotante -->
                 <div class="absolute bottom-0 right-0 bg-white p-4 hidden md:block">
@@ -243,8 +245,8 @@
                         <div>
                             <h4 class="font-serif text-2xl mb-1 group-hover:italic transition-all">Casa La Puntilla</h4>
                             <p class="text-xs text-gray-500 uppercase tracking-widest">Vivienda · Villarrica, Chile</p>
-                            <span class="mt-4 text-[10px] font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver proyecto · 6 fotos</span>
-                        <p class="text-[11px] text-gray-500 uppercase tracking-widest mt-2">Fotografías gentileza de Casa La Puntilla · @casalapuntilla</p>
+                            <button type="button" class="mt-4 text-xs font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver proyecto · 6 fotos</button>
+                        <p class="text-xs text-gray-500 uppercase tracking-widest mt-2">Fotografías gentileza de Casa La Puntilla · @casalapuntilla</p>
                         </div>
                         <span class="text-2xl font-serif text-gray-300">01</span>
                     </div>
@@ -271,7 +273,7 @@
                             <h4 class="font-serif text-2xl mb-1 group-hover:italic transition-all">Quincho</h4>
                             <p class="text-xs text-gray-500 uppercase tracking-widest">Espacio social</p>
                         <p class="text-sm text-gray-500 font-light leading-relaxed mt-3 max-w-md">Un quincho de uso diario con piso tipo madera envejecida, que resiste el uso intenso y mantiene la calidez de la madera.</p>
-                            <span class="mt-4 text-[10px] font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver proyecto · 4 fotos</span>
+                            <button type="button" class="mt-4 text-xs font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver proyecto · 4 fotos</button>
                         </div>
                         <span class="text-2xl font-serif text-gray-300">02</span>
                     </div>
@@ -288,7 +290,7 @@
                             <h4 class="font-serif text-2xl mb-1 group-hover:italic transition-all">Café y Pastelería Marriet</h4>
                             <p class="text-xs text-gray-500 uppercase tracking-widest">Local comercial</p>
                         <p class="text-sm text-gray-500 font-light leading-relaxed mt-3 max-w-md">Un local pensado para el alto tráfico, con materiales que envejecen bien y una atmósfera cálida.</p>
-                            <span class="mt-4 text-[10px] font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver proyecto · 7 fotos</span>
+                            <button type="button" class="mt-4 text-xs font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver proyecto · 7 fotos</button>
                         </div>
                         <span class="text-2xl font-serif text-gray-300">03</span>
                     </div>
@@ -305,7 +307,7 @@
                             <h4 class="font-serif text-2xl mb-1 group-hover:italic transition-all">Casa Los Riscos</h4>
                             <p class="text-xs text-gray-500 uppercase tracking-widest">Vivienda · Pucón, Chile</p>
                         <p class="text-sm text-gray-500 font-light leading-relaxed mt-3 max-w-md">Baños, cocina y terraza con un mismo lenguaje material, definido junto al arquitecto Daniel Marín y el constructor Felipe Prado.</p>
-                            <span class="mt-4 text-[10px] font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver proyecto · 7 fotos</span>
+                            <button type="button" class="mt-4 text-xs font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver proyecto · 7 fotos</button>
                         </div>
                         <span class="text-2xl font-serif text-gray-300">04</span>
                     </div>
@@ -322,7 +324,7 @@
                             <h4 class="font-serif text-2xl mb-1 group-hover:italic transition-all">Tienda Deco 2001</h4>
                             <p class="text-xs text-gray-500 uppercase tracking-widest">Local comercial · Villarrica, Chile</p>
                         <p class="text-sm text-gray-500 font-light leading-relaxed mt-3 max-w-md">Un piso que aporta calidez frente a la lluvia y el bosque, y convierte la tienda en refugio para los objetos en exhibición.</p>
-                            <span class="mt-4 text-[10px] font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver proyecto · 5 fotos</span>
+                            <button type="button" class="mt-4 text-xs font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver proyecto · 5 fotos</button>
                         </div>
                         <span class="text-2xl font-serif text-gray-300">05</span>
                     </div>
@@ -339,7 +341,7 @@
                             <h4 class="font-serif text-2xl mb-1 group-hover:italic transition-all">Mawün Lodge</h4>
                             <p class="text-xs text-gray-500 uppercase tracking-widest">Hotelería · Villarrica - Pucón, Chile</p>
                         <p class="text-sm text-gray-500 font-light leading-relaxed mt-3 max-w-md">Un refugio de madera abierto al bosque, donde cada recorrido termina en la luz.</p>
-                            <span class="mt-4 text-[10px] font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver proyecto · 5 fotos</span>
+                            <button type="button" class="mt-4 text-xs font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver proyecto · 5 fotos</button>
                         </div>
                         <span class="text-2xl font-serif text-gray-300">06</span>
                     </div>
@@ -356,7 +358,7 @@
                             <h4 class="font-serif text-2xl mb-1 group-hover:italic transition-all">Casa AG</h4>
                             <p class="text-xs text-gray-500 uppercase tracking-widest">Vivienda · Villarrica, Chile</p>
                         <p class="text-sm text-gray-500 font-light leading-relaxed mt-3 max-w-md">Un baño de visitas donde la madera acanalada y el verde profundo convierten un espacio pequeño en un gesto de bienvenida.</p>
-                            <span class="mt-4 text-[10px] font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver proyecto · 7 fotos</span>
+                            <button type="button" class="mt-4 text-xs font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver proyecto · 7 fotos</button>
                         </div>
                         <span class="text-2xl font-serif text-gray-300">07</span>
                     </div>
@@ -373,7 +375,7 @@
                             <h4 class="font-serif text-2xl mb-1 group-hover:italic transition-all">Local comercial</h4>
                             <p class="text-xs text-gray-500 uppercase tracking-widest">Proyecto en proceso · 2026</p>
                         <p class="text-sm text-gray-500 font-light leading-relaxed mt-3 max-w-md">Una casa de ladrillo que se transforma en local comercial. De julio a noviembre: aislación para el invierno del sur, revestimiento metálico, escalera exterior, espacios amplios y madera con un tono elegido en obra.</p>
-                            <span class="mt-4 text-[10px] font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver proyecto · 6 fotos</span>
+                            <button type="button" class="mt-4 text-xs font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver proyecto · 6 fotos</button>
                         </div>
                         <span class="text-2xl font-serif text-gray-300">08</span>
                     </div>
@@ -390,7 +392,7 @@
                             <h4 class="font-serif text-2xl mb-1 group-hover:italic transition-all">Casa CB</h4>
                             <p class="text-xs text-gray-500 uppercase tracking-widest">Vivienda · Pucón, Chile · En proceso</p>
                         <p class="text-sm text-gray-500 font-light leading-relaxed mt-3 max-w-md">Una vivienda con vista al volcán en Pucón: ventanas en esquina hacia el paisaje, madera, revestimiento oscuro y piedra.</p>
-                            <span class="mt-4 text-[10px] font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver proyecto · 2 fotos</span>
+                            <button type="button" class="mt-4 text-xs font-bold tracking-widest uppercase border-b border-gray-300 inline-block pb-1">Ver proyecto · 2 fotos</button>
                         </div>
                         <span class="text-2xl font-serif text-gray-300">09</span>
                     </div>
@@ -406,7 +408,7 @@
         
         <div class="max-w-screen-2xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
             <div>
-                <span class="text-xs font-bold tracking-[0.3em] text-gray-500 uppercase mb-4 block">Nuestro Enfoque</span>
+                <span class="text-xs font-bold tracking-[0.3em] text-gray-400 uppercase mb-4 block">Nuestro Enfoque</span>
                 <h2 class="font-serif text-4xl md:text-6xl mb-8 leading-tight">Del paisaje al detalle, <br> <span class="text-gray-500 italic">con mirada curatorial.</span></h2>
                 <p class="text-gray-400 font-light text-lg leading-relaxed max-w-md">
                     Cada proyecto nace del lugar: la luz, el clima y el paisaje del sur de Chile. Desde ahí diseñamos interiores para ser vividos, eligiendo materiales, piezas y arte que dialogan con la arquitectura y con la vida de quien habita cada espacio.
@@ -416,19 +418,19 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
                 <div class="border-l border-gray-800 pl-6 hover:border-white transition-colors duration-500">
                     <h5 class="font-serif text-xl mb-3">Interiorismo por sustracción</h5>
-                    <p class="text-sm text-gray-500 leading-relaxed">Distribución y recorridos pensados para que la luz y el espacio respiren.</p>
+                    <p class="text-sm text-gray-400 leading-relaxed">Distribución y recorridos pensados para que la luz y el espacio respiren.</p>
                 </div>
                 <div class="border-l border-gray-800 pl-6 hover:border-white transition-colors duration-500">
                     <h5 class="font-serif text-xl mb-3">Mobiliario a medida</h5>
-                    <p class="text-sm text-gray-500 leading-relaxed">Piezas en maderas y piedras nobles, diseñadas para cada lugar y pensadas para durar.</p>
+                    <p class="text-sm text-gray-400 leading-relaxed">Piezas en maderas y piedras nobles, diseñadas para cada lugar y pensadas para durar.</p>
                 </div>
                 <div class="border-l border-gray-800 pl-6 hover:border-white transition-colors duration-500">
                     <h5 class="font-serif text-xl mb-3">Curaduría de arte y objeto</h5>
-                    <p class="text-sm text-gray-500 leading-relaxed">Obras y objetos que conectan con las personas y dan identidad a la vida diaria en cada espacio.</p>
+                    <p class="text-sm text-gray-400 leading-relaxed">Obras y objetos que conectan con las personas y dan identidad a la vida diaria en cada espacio.</p>
                 </div>
                 <div class="border-l border-gray-800 pl-6 hover:border-white transition-colors duration-500">
                     <h5 class="font-serif text-xl mb-3">Ambientación y detalle</h5>
-                    <p class="text-sm text-gray-500 leading-relaxed">Luz, texturas y objetos que dan calidez y carácter a cada espacio.</p>
+                    <p class="text-sm text-gray-400 leading-relaxed">Luz, texturas y objetos que dan calidez y carácter a cada espacio.</p>
                 </div>
             </div>
         </div>
@@ -510,7 +512,7 @@
                              onclick="openGallery(5)">
                     </div>
                     <div class="border-t border-black pt-4">
-                        <span class="text-[10px] font-bold uppercase tracking-widest text-gray-400">Inmobiliario · Diciembre 2026</span>
+                        <span class="text-xs font-bold uppercase tracking-widest text-gray-500">Inmobiliario · Diciembre 2026</span>
                         <h4 class="font-serif text-xl mt-2 group-hover:underline decoration-1 underline-offset-4">Espacios que se sienten cálidos desde la entrada</h4>
                         <p class="text-sm text-gray-600 font-light leading-relaxed mt-3">Un espacio cuenta cómo se vivirá. Trabajamos la luz, las texturas y los objetos para que cada visita imagine su vida ahí.</p>
                         <a href="#" onclick="openGallery(5);return false;" class="mt-4 text-xs font-bold tracking-widest uppercase border-b border-gray-300 inline-block w-max pb-1">Ver las fotos de Mawün Lodge</a>
@@ -523,7 +525,7 @@
                              onclick="openGallery(8)">
                     </div>
                     <div class="border-t border-black pt-4">
-                        <span class="text-[10px] font-bold uppercase tracking-widest text-gray-400">Arte y objeto · Diciembre 2026</span>
+                        <span class="text-xs font-bold uppercase tracking-widest text-gray-500">Arte y objeto · Diciembre 2026</span>
                         <h4 class="font-serif text-xl mt-2 group-hover:underline decoration-1 underline-offset-4">Contexto de identidad</h4>
                         <p class="text-sm text-gray-600 font-light leading-relaxed mt-3">Cerámica, textiles y obras de creadores del sur conectan cada espacio con su lugar y reúnen a quienes lo habitan.</p>
                         <a href="#" onclick="openGallery(8);return false;" class="mt-4 text-xs font-bold tracking-widest uppercase border-b border-gray-300 inline-block w-max pb-1">Ver las fotos</a>
@@ -536,7 +538,7 @@
                              onclick="openGallery(7)">
                     </div>
                     <div class="border-t border-black pt-4">
-                        <span class="text-[10px] font-bold uppercase tracking-widest text-gray-400">Servicios · Diciembre 2026</span>
+                        <span class="text-xs font-bold uppercase tracking-widest text-gray-500">Servicios · Diciembre 2026</span>
                         <h4 class="font-serif text-xl mt-2 group-hover:underline decoration-1 underline-offset-4">Interiorismo curatorial del habitar</h4>
                         <p class="text-sm text-gray-600 font-light leading-relaxed mt-3">Acompañamos cada proyecto según su momento: una asesoría puntual, un proyecto completo, el seguimiento en obra o la dirección integral, hasta la elección de cada material.</p>
                         <a href="#" onclick="openGallery(7);return false;" class="mt-4 text-xs font-bold tracking-widest uppercase border-b border-gray-300 inline-block w-max pb-1">Ver las 11 fotos de Casa CG</a>
@@ -561,11 +563,11 @@
                     <input type="text" name="_honey" class="je-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
                     <div class="je-f-row">
                         <div class="je-f">
-                            <label class="je-l" for="cot-nombre">Nombre</label>
+                            <label class="je-l" for="cot-nombre">Nombre <span aria-hidden="true">*</span></label>
                             <input type="text" id="cot-nombre" name="Nombre" required autocomplete="name">
                         </div>
                         <div class="je-f">
-                            <label class="je-l" for="cot-contacto">Correo o teléfono</label>
+                            <label class="je-l" for="cot-contacto">Correo o teléfono <span aria-hidden="true">*</span></label>
                             <input type="text" id="cot-contacto" name="Correo o teléfono" required autocomplete="email">
                         </div>
                     </div>
@@ -667,7 +669,7 @@
 </div>
 
             <!-- Bottom Footer -->
-            <div class="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-gray-100 text-xs text-gray-400 uppercase tracking-wider">
+            <div class="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-gray-100 text-xs text-gray-500 uppercase tracking-wider">
                 <p>&copy; 2026 JUSEPA® Estudio. Fotos de uso exclusivo.</p>
                 <div class="flex space-x-6 mt-4 md:mt-0">
                     <a href="#" class="hover:text-gray-600">Privacidad</a>
@@ -680,16 +682,16 @@
 
     <!-- MODAL / VISOR DE IMÁGENES -->
     <!-- Este div está oculto (hidden) y se muestra al hacer clic en una foto del journal -->
-    <div id="image-modal" class="fixed inset-0 z-[60] bg-black/90 hidden flex justify-center items-center p-4 transition-opacity duration-300 backdrop-blur-sm" onclick="closeModal()">
+    <div id="image-modal" role="dialog" aria-modal="true" aria-label="Galería de fotos" class="fixed inset-0 z-[60] bg-black/90 hidden flex justify-center items-center p-4 transition-opacity duration-300 backdrop-blur-sm" onclick="closeModal()">
         <!-- Botón de cerrar -->
-        <span class="absolute top-4 right-8 text-white text-5xl font-light cursor-pointer hover:text-gray-300 z-[70]">&times;</span>
+        <button type="button" id="modal-close" aria-label="Cerrar galería" class="absolute top-4 right-8 text-white text-5xl font-light cursor-pointer hover:text-gray-300 z-[70]">&times;</button>
         <!-- Imagen ampliada -->
-        <span id="modal-prev" class="je-nav-btn left-2 md:left-8 hidden" onclick="event.stopPropagation();stepGallery(-1)">&#8249;</span>
+        <button type="button" id="modal-prev" aria-label="Foto anterior" class="je-nav-btn left-2 md:left-8 hidden" onclick="event.stopPropagation();stepGallery(-1)">&#8249;</button>
         <figure class="m-0 flex flex-col items-center" onclick="event.stopPropagation()">
             <img id="modal-img" class="max-h-[82vh] max-w-full object-contain shadow-2xl rounded-sm" src="" alt="Vista ampliada">
             <figcaption id="modal-cap" class="text-white/80 text-xs tracking-widest uppercase mt-4 text-center"></figcaption>
         </figure>
-        <span id="modal-next" class="je-nav-btn right-2 md:right-8 hidden" onclick="event.stopPropagation();stepGallery(1)">&#8250;</span>
+        <button type="button" id="modal-next" aria-label="Foto siguiente" class="je-nav-btn right-2 md:right-8 hidden" onclick="event.stopPropagation();stepGallery(1)">&#8250;</button>
     </div>
 
     <!-- SCRIPTS -->
@@ -708,7 +710,7 @@
 
         // Galerías de proyectos
         const galleries = [{"t": "Casa La Puntilla", "imgs": [["p-puntilla-01-exterior-terraza.jpg", "Terraza y fachada de Casa La Puntilla"], ["p-puntilla-03-terraza-fachada.jpg", "Terraza junto a la fachada"], ["p-puntilla-07-living-ventanal.jpg", "Living con ventanal hacia el bosque"], ["p-puntilla-10-comedor-cocina.jpg", "Comedor y cocina integrados"], ["p-puntilla-11-cocina.jpg", "Cocina"], ["p-puntilla-15-bano.jpg", "Baño"]]}, {"t": "Quincho", "imgs": [["p-quincho-01-comedor.jpg", "Comedor del quincho con zona de parrilla"], ["p-quincho-02-detalle-piso.jpg", "Detalle de la transición entre pisos"], ["p-quincho-03-meson.jpg", "Mesón de piedra oscura con muebles de madera de celosía"], ["p-quincho-04-parrilla.jpg", "Zona de parrilla con campana negra y muro de porcelanato gris"]]}, {"t": "Café y Pastelería Marriet", "imgs": [["p-marriet-01-fachada.jpg", "Fachada del café"], ["p-marriet-02-salon.jpg", "Salón"], ["p-marriet-03b-vitrina.jpg", "Vitrina de pastelería con muro de azulejo negro"], ["p-marriet-04-mesa.jpg", "Mesa"], ["p-marriet-05-pasillo.jpg", "Pasillo"], ["p-marriet-07-comedor.jpg", "Comedor con pizarras y ventanas de marco negro"], ["p-marriet-08-piso.jpg", "Revestimientos del Portal Francés en Marriet"]]}, {"t": "Casa Los Riscos", "imgs": [["p-los-riscos-01-exterior.jpg", "Fachada de Casa Los Riscos entre árboles, con el volcán al fondo"], ["p-los-riscos-17-vanitorio.jpg", "Vanitorio de madera clara con cubierta de granito negro y lavamanos de apoyo negro"], ["p-los-riscos-14-bano-ventana.jpg", "Baño con muro efecto mármol, ventana y grifería negra"], ["p-los-riscos-13-ducha-nicho.jpg", "Ducha con muro efecto mármol, nicho y perfiles negros"], ["p-los-riscos-15-wc.jpg", "Sanitario negro mate junto a revestimiento de madera"], ["p-los-riscos-16-lampara.jpg", "Luminaria negra en cielo de madera"], ["p-los-riscos-12-cocina.jpg", "Cubierta negra veteada con muebles de madera clara"]]}, {"t": "Tienda Deco 2001", "imgs": [["p-deco2001-01-piso-meson.jpg", "Piso símil madera y mesón"], ["p-deco2001-02-meson-isla.jpg", "Mesón isla"], ["p-deco2001-03-estanteria.jpg", "Estantería"], ["p-deco2001-04-meson-canastos.jpg", "Mesón con canastos"], ["p-deco2001-05-pasillo.jpg", "Pasillo de la tienda"]]}, {"t": "Mawün Lodge", "imgs": [["p-mawun-00-entrada.jpg", "Entrada al atardecer"], ["p-mawun-00b-hall-doble-altura.jpg", "Hall de entrada de doble altura con cielo de madera"], ["p-mawun-00c-hall-ventanal.jpg", "Hall con ventanales hacia el bosque"], ["p-mawun-00d-recepcion.jpg", "Sala de recepción"], ["p-mawun-01-dormitorio.jpg", "Dormitorio en madera nativa"], ["p-mawun-02-pasillo.jpg", "Pasillo"], ["p-mawun-03-bano.jpg", "Baño"], ["p-mawun-06-bano-vanitorio.jpg", "Vanitorio de madera con lavamanos de apoyo"]]}, {"t": "Casa AG", "imgs": [["p-casa-ag-01-bano-visitas.jpg", "Baño de visitas con vanitorio de madera acanalada y azulejo verde"], ["p-casa-ag-02-exterior.jpg", "Fachada revestida en madera con vigas y celosías"], ["p-casa-ag-03-vista-lago.jpg", "Ventanales de esquina abiertos al lago y la cordillera"], ["p-casa-ag-04-ducha-dorada.jpg", "Ducha con azulejo verde y grifería dorada"], ["p-casa-ag-05-ducha-madera.jpg", "Ducha con porcelanato símil madera y nicho bajo la ventana"], ["p-casa-ag-06-ducha-negra.jpg", "Ducha con porcelanato símil madera y grifería negra"], ["p-casa-ag-07-bano-marmol.jpg", "Baño con porcelanato símil mármol y grifería negra"]]}, {"t": "Casa CG", "imgs": [["p-casa-cg-exterior.jpg", "Casa de revestimiento negro y grandes ventanales entre árboles"], ["p-casa-cg-03-fachada-balcon.jpg", "Fachada con alero de madera y balcón de vidrio"], ["p-casa-cg-09-ventanales-jardin.jpg", "Volúmenes negros con ventanales hacia el jardín"], ["p-casa-cg-10-terraza-cubierta.jpg", "Terraza cubierta de piedra junto al bosque"], ["p-casa-cg-02-terraza-lago.jpg", "Terraza con vista al lago y la cordillera"], ["p-casa-cg-cocina.jpg", "Cocina verde con isla, azulejos blancos y cielo de madera"], ["p-casa-cg-vitrina.jpg", "Vitrina verde de madera y vidrio con libros y objetos"], ["p-casa-cg-04-bano-baldosas.jpg", "Baño con piso de baldosas estampadas y mueble gris"], ["p-casa-cg-07-ducha-baldosas.jpg", "Ducha con muro de baldosas estampadas"], ["p-casa-cg-08-vanitorio.jpg", "Vanitorio de madera con cubierta clara"], ["p-casa-cg-06-ducha-gris.jpg", "Ducha con porcelanato gris de gran formato"]]}, {"t": "Oficio local", "imgs": [["p-comun-01-mesa-exterior.jpg", "Mesa larga bajo los árboles con mantas tejidas, pieles y faroles de vidrio"], ["p-comun-02-lamparas-mimbre.jpg", "Lámparas de mimbre bajo cielo de madera"], ["p-casa-cg-vitrina.jpg", "Vitrina verde de madera y vidrio con libros y objetos"]]}, {"t": "Local comercial", "imgs": [["p-local-01-antes.jpg", "La casa de ladrillo antes de la remodelación"], ["p-local-02-madera.jpg", "Madera en el alero"], ["p-local-03-tono.jpg", "Muestras de madera para elegir el tono en obra"], ["p-local-04-interior.jpg", "Interior en obra"], ["p-local-05-fachada-a.jpg", "Fachada en noviembre"], ["p-local-06-fachada-b.jpg", "Fachada con revestimiento metálico y madera"]]}, {"t": "Casa CB", "imgs": [["p-casa-cb-01-ventana-volcan.jpg", "Ventana en esquina con vista al volcán"], ["p-casa-cb-02-fachada.jpg", "Fachada en obra con ventanal, madera y revestimiento oscuro"]]}];
-        let gIdx = -1, gPos = 0;
+        let gIdx = -1, gPos = 0, jeLastFocus = null;
         function showGallery() {
             const g = galleries[gIdx], it = g.imgs[gPos];
             const img = document.getElementById('modal-img');
@@ -722,6 +724,8 @@
             gIdx = i; gPos = 0; showGallery();
             document.getElementById('image-modal').classList.remove('hidden');
             document.body.style.overflow = 'hidden';
+            jeLastFocus = document.activeElement;
+            document.getElementById('modal-close').focus();
         }
         function stepGallery(d) {
             if (gIdx < 0) return;
@@ -750,14 +754,23 @@
             const modal = document.getElementById('image-modal');
             
             // Ocultar modal y restaurar scroll
+            if (modal.classList.contains('hidden')) return;
             modal.classList.add('hidden');
             document.body.style.overflow = 'auto';
+            if (jeLastFocus && jeLastFocus.focus) jeLastFocus.focus();
         }
 
         // Cerrar con la tecla ESC
         document.addEventListener('keydown', function(event) {
             if (event.key === "Escape") {
                 closeModal();
+            }
+            const m = document.getElementById('image-modal');
+            if (event.key === "Tab" && !m.classList.contains('hidden')) {
+                const bs = Array.from(m.querySelectorAll('button')).filter(function(b){ return !b.classList.contains('hidden'); });
+                const i = bs.indexOf(document.activeElement);
+                event.preventDefault();
+                bs[(i + (event.shiftKey ? -1 : 1) + bs.length) % bs.length].focus();
             }
             if (event.key === "ArrowRight") stepGallery(1);
             if (event.key === "ArrowLeft") stepGallery(-1);
@@ -789,8 +802,9 @@
                 aviso.textContent = '';
                 const nombre = form.querySelector('#cot-nombre');
                 const contacto = form.querySelector('#cot-contacto');
-                if (!nombre.value.trim()) { aviso.textContent = 'Escriba su nombre para continuar.'; nombre.focus(); return; }
-                if (!contacto.value.trim()) { aviso.textContent = 'Deje su correo o teléfono para responderle.'; contacto.focus(); return; }
+                nombre.removeAttribute('aria-invalid'); contacto.removeAttribute('aria-invalid');
+                if (!nombre.value.trim()) { aviso.textContent = 'Escriba su nombre para continuar.'; nombre.setAttribute('aria-invalid','true'); nombre.setAttribute('aria-describedby','cot-aviso'); nombre.focus(); return; }
+                if (!contacto.value.trim()) { aviso.textContent = 'Deje su correo o teléfono para responderle.'; contacto.setAttribute('aria-invalid','true'); contacto.setAttribute('aria-describedby','cot-aviso'); contacto.focus(); return; }
                 if (form._honey.value) return;
                 const datos = {};
                 new FormData(form).forEach(function(v, k){
