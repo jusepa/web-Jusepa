@@ -1,0 +1,5 @@
+# No publicar en jusepa.cl los archivos de trabajo de Claude Code
+/.claude
+/.mcp.json
+/CLAUDE.md
+/.playwright-mcp
